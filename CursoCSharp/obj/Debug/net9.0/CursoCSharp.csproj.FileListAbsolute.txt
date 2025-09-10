@@ -1,0 +1,14 @@
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/bin/Debug/net9.0/CursoCSharp
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/bin/Debug/net9.0/CursoCSharp.deps.json
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/bin/Debug/net9.0/CursoCSharp.runtimeconfig.json
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/bin/Debug/net9.0/CursoCSharp.dll
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/bin/Debug/net9.0/CursoCSharp.pdb
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/CursoCSharp.GeneratedMSBuildEditorConfig.editorconfig
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/CursoCSharp.AssemblyInfoInputs.cache
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/CursoCSharp.AssemblyInfo.cs
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/CursoCSharp.csproj.CoreCompileInputs.cache
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/CursoCSharp.dll
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/refint/CursoCSharp.dll
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/CursoCSharp.pdb
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/CursoCSharp.genruntimeconfig.cache
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/ref/CursoCSharp.dll
