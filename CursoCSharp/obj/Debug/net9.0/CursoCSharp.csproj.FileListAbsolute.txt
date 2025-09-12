@@ -12,3 +12,4 @@
 /home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/CursoCSharp.pdb
 /home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/CursoCSharp.genruntimeconfig.cache
 /home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/ref/CursoCSharp.dll
+/home/dj/Projetos/Aprendendo C#/CursoCSharp/obj/Debug/net9.0/CursoCSharp.sourcelink.json
