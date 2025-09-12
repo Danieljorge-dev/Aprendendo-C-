@@ -373,7 +373,7 @@ Cada caixa (variável) pode guardar apenas um tipo específico de informação:
 
 1. **Comece devagar** - Entenda cada linha de código (eu também estou aprendendo!)
 2. **Pratique bastante** - Faça pequenos testes
-3. **Erros são normais** - Eles ajudam a aprender (eu também já errei muito!)
+3. **Erros são normais** - Eles ajudam a aprender (eu também já errei e vou errar muito!)
 4. **Use nomes descritivos** - Para variáveis e funções
 5. **Comente seu código** - Ajuda a entender depois
 
