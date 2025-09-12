@@ -479,7 +479,7 @@ Se você quiser reforçar sua base em lógica de programação, recomendo esta e
 
 - [Playlist de Lógica de Programação](https://www.youtube.com/watch?v=JaTf3dhx464&list=PLfdDa19nz5SpJMLiGkRSctLH7QBr44goY)
 
-[![Instalação do .NET FRAMEWORK](https://www.google.com/imgres?q=instalar%20o%20.net%20C%23&imgurl=https%3A%2F%2Fdkrn4sk0rn31v.cloudfront.net%2Fuploads%2F2022%2F05%2Fcomo-instalar-o-csharp-e-nosso-primeiro-exemplo.png&imgrefurl=https%3A%2F%2Fwww.treinaweb.com.br%2Fblog%2Fcomo-instalar-o-csharp-e-nosso-primeiro-exemplo&docid=emCFEkpJQz73BM&tbnid=2h_dEs4ioQlpJM&vet=12ahUKEwjapKeUqdSPAxU4q5UCHeSVAkcQM3oECB0QAA..i&w=1366&h=768&hcb=2&ved=2ahUKEwjapKeUqdSPAxU4q5UCHeSVAkcQM3oECB0QAA)
+[![Instalação do .NET FRAMEWORK](https://i.ytimg.com/an_webp/9CqTOpnKLdE/mqdefault_6s.webp?du=3000&sqp=CLO-ksYG&rs=AOn4CLBkbGCwEhtfoswbIKBG-dQSjTycFA)
 
 - [Link do tutorial para instalar o .NET FRAMEWORK](https://www.youtube.com/watch?v=7rmVRVRP3F0)
 
