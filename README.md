@@ -8,7 +8,7 @@ Este repositório contém exercícios simples que eu (Daniel) criei enquanto apr
 
 ## 🎯 Para quem é isso?
 
-Este material é para pessoas que estão **começando do zero** na programação, **exatamente como eu**! Não é necessário saber nada de programação para entender esses exercícios. Tudo será explicado passo a passo, de forma bem simples.
+Este material é para pessoas que estão **começando do zero** na programação, **exatamente como eu**! É necessário saber lógica de programação e a configuração da IDE e ter instalado o .NET para executar os projetos para entender esses exercícios. Tudo será explicado passo a passo, de forma bem simples.
 
 ## 🤔 O que é programação?
 
@@ -478,6 +478,10 @@ Se você quiser reforçar sua base em lógica de programação, recomendo esta e
 [![Lógica de Programação](https://img.youtube.com/vi/JaTf3dhx464/0.jpg)](https://www.youtube.com/watch?v=JaTf3dhx464&list=PLfdDa19nz5SpJMLiGkRSctLH7QBr44goY)
 
 - [Playlist de Lógica de Programação](https://www.youtube.com/watch?v=JaTf3dhx464&list=PLfdDa19nz5SpJMLiGkRSctLH7QBr44goY)
+
+[![Instalação do .NET FRAMEWORK](https://www.google.com/imgres?q=instalar%20o%20.net%20C%23&imgurl=https%3A%2F%2Fdkrn4sk0rn31v.cloudfront.net%2Fuploads%2F2022%2F05%2Fcomo-instalar-o-csharp-e-nosso-primeiro-exemplo.png&imgrefurl=https%3A%2F%2Fwww.treinaweb.com.br%2Fblog%2Fcomo-instalar-o-csharp-e-nosso-primeiro-exemplo&docid=emCFEkpJQz73BM&tbnid=2h_dEs4ioQlpJM&vet=12ahUKEwjapKeUqdSPAxU4q5UCHeSVAkcQM3oECB0QAA..i&w=1366&h=768&hcb=2&ved=2ahUKEwjapKeUqdSPAxU4q5UCHeSVAkcQM3oECB0QAA)
+
+- [Link do tutorial para instalar o .NET FRAMEWORK](https://www.youtube.com/watch?v=7rmVRVRP3F0)
 
 
 ### Outros recursos úteis:
