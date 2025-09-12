@@ -19,7 +19,7 @@ Programação é como dar instruções para o computador. Assim como você dá i
 1. Certifique-se de ter o .NET SDK instalado
 2. Clone este repositório:
    ```bash
-   git clone https://github.com/Danieljorg-dev/Aprendendo-C.git
+   github.com/Danieljorge-dev/Aprendendo-C-Sharp.git
    ```
 3. Navegue até a pasta do projeto
 4. Execute com o comando:
